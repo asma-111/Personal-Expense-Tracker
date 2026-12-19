@@ -146,7 +146,7 @@ Composite foreign keys `(category_id, user_id)` guarantee that a transaction can
 
 1. **Clone the repository** into your web server folder (`htdocs` for XAMPP, `www` for WAMP):
    ```bash
-   git clone https://github.com/YOUR_USERNAME/personal-expense-tracker.git
+   git clone https://github.com/asma-111/personal-expense-tracker.git
    ```
 
 2. **Start Apache and MySQL** from your XAMPP / WAMP control panel.
